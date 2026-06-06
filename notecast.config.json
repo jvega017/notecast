@@ -1,0 +1,14 @@
+{
+  "title": "My Notes, Out Loud",
+  "description": "A private podcast of my notes, narrated by my computer. No API keys, no cloud, just Markdown in and audio out.",
+  "author": "Your Name",
+  "language": "en-au",
+  "site_url": "https://example.pages.dev",
+  "input_dir": "examples/notes",
+  "output_dir": "dist",
+  "cover": "",
+  "voice": "",
+  "rate": 0,
+  "intro": "{title}.",
+  "outro": "End of note."
+}
